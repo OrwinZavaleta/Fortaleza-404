@@ -7,6 +7,10 @@ jspm_packages/
 .cache/
 .temp/
 
+# Turborepo
+.turbo/
+docs/
+
 # Carpetas de construcción (Build)
 dist/
 build/
