@@ -1,0 +1,46 @@
+# Dependencias
+node_modules/
+jspm_packages/
+
+# Temporales y Cache de Parcel
+.parcel-cache/
+.cache/
+.temp/
+
+# Carpetas de construcción (Build)
+dist/
+build/
+out/
+lib/
+bin/
+
+# TypeScript
+tsconfig.tsbuildinfo
+
+# Variables de entorno (SECRETOS - Muy importante para Colyseus)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Archivos del Sistema / IDEs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Bases de datos locales (si usas alguna con Colyseus)
+*.sqlite
